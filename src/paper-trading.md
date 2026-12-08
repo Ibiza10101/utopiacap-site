@@ -7,4 +7,4 @@ layout: base.njk
 
 A demo trading account to practice with — no real money, fills simulated against live market quotes.
 
-**Coming soon.** This page will link to the live login once the server is set up.
+<strong><a href="https://paper.utopiacap.com">Log in to Paper Trading</a></strong>
